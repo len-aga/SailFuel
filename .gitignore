@@ -1,0 +1,5 @@
+/dist/
+__pycache__/
+client.dat
+Spritmonitor_API_Key.txt
+Spritmonitor_User_Token.txt

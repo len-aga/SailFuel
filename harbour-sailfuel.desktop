@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=SailFuel
+Comment=Tankbuch für Sailfish OS
+Exec=sailfish-qml harbour-sailfuel
+Icon=harbour-sailfuel
+Terminal=false
+X-Nemo-Application-Type=silica-qt5
