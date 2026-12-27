@@ -13,7 +13,7 @@ The interface is available in English and German. Fresh installations start in E
 
 Download the RPM from [GitHub Releases](https://github.com/len-aga/SailFuel/releases) and install it on Sailfish OS. The app uses Sailfish Silica, Sailfish Pickers, Qt Multimedia, PyOtherSide, Python 3 and FFmpeg. The RPM declares these dependencies.
 
-Open **Settings** from the vehicle overview's pull-down menu, enter your personal Spritmonitor API token and save it. Your personal token is stored locally and sent to Spritmonitor over HTTPS. [Manage your Spritmonitor tokens](https://www.spritmonitor.de/en/my_account/password.html).
+Open **Settings** from the vehicle overview's pull-down menu, enter your personal Spritmonitor API token and save it. Your personal token is stored locally and sent to Spritmonitor over HTTPS. [Manage your Spritmonitor tokens](https://www.spritmonitor.de/en/my_account/change_password.html).
 
 ## Build from source
 
